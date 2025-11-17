@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+  <link rel="stylesheet" href="request-delivery.css">
+  <link href="/fontawesome-free-7.0.1-web/css/fontawesome.css" rel="stylesheet" />
+  <link href="/fontawesome-free-7.0.1-web/css/brands.css" rel="stylesheet" />
+  <link href="/fontawesome-free-7.0.1-web/css/solid.css" rel="stylesheet" />
+  <link href="/fontawesome-free-7.0.1-web/css/sharp-thin.css" rel="stylesheet" />
+  <link href="/fontawesome-free-7.0.1-web/css/sharp-duotone-thin.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="navigation">
+        <div class="left">
+            <i class="fa-solid fas fa-star-of-life"></i>
+            <h2>SAURINKUDelivery</h2>
+        </div>
+        <div class="middle">
+            <p ><a href="Dasboard.html" style="color: black;">Dashboard</a></p>
+            <a href="request-delivery.html">Request Delivery</a>
+        </div>
+        <div class="right">
+            <button><i class="fa-solid fa-search"></i> Search orders...</button>
+            <i class="fa-solid fa-bell"></i>
+            <a href="Landing_page.html">logout</a>
+            <img src="rider.png" alt="" width="50px">
+        </div>
+    </div> 
+    <form class="delivery-form">
+        <h1>Request New Delivery</h1>
+      
+        <div class="placeholder">
+              <p>Pick up Address</p>
+            <input type="text"  placeholder="123, Elm City State 90210">
+            <p>Delivery Address</p>
+            <input type="text"  placeholder="456 Oak Ave, Town State 90211">
+            <p>Package Description</p>
+            <input type="text"  placeholder= "small electronics, fragile" style="padding-bottom: 50px;">
+             <p>Receiver Name</p>
+            <input type="text"  placeholder="Alice Smith">
+             <p>Receiver phone</p>
+            <input type="number" placeholder="000-000-0000"><br>
+            <button><i class="fa-solid fa-triangle-exclamation"></i>calculated price: $25.00</button>
+        </div>
+        <div class="bottom">
+            <h3>Payment Method</h3>
+            <input type="radio" name="payment"><i class="fa-solid fa-wallet"></i> <label>online payment</label><br>
+             <input type="radio" name="payment"><i class="fa-solid fa-wallet"></i> <label>cash on delivery</label>
+              <button>Confirm Request</button>
+        </div>
+         
+    </form>   
+    
+</body>
+</html>

@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 0px;
+    position: fixed;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    z-index: 3;
+    border: 1px solid #e9e4e4;
+}
+.left{
+    display: flex;
+    gap: 10px;
+    color:  rgb(36, 95, 36);
+}
+.left i{
+    font-size: 30px;
+}
+.middle{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.middle a{
+    color: rgb(36, 95, 36) ;
+    text-decoration: none;
+}
+.right{
+    gap: 20px;
+    position: relative;
+    bottom: 20px;
+    
+}
+.right button {
+    padding-right: 200px;
+    padding-left: 0px;
+    border: 1px solid #ccc;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    background-color: white;
+    color: #ccc;
+
+
+}
+.right i{
+    font-size: 20px;
+    color: #524f4f;
+    
+
+}
+.right a{
+    padding: 8px;
+    margin: 0px 10px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+
+
+}
+.right img{
+    margin: 2px 5px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    position: relative;
+    top: 20px;
+}
+.con1{
+    border: 1px solid #ccc;
+    background-color:  rgb(180, 248, 180);
+    color: black;
+    padding: 20px;
+    padding-right: 200px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 20px;
+    position: absolute;
+    top: 150px;
+    left: 30px;
+}
+.con2{
+    border: 1px solid #ccc;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    padding-right: 200px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 20px;
+    position: absolute;
+    top: 150px;
+    left: 360px;
+}
+.con3{
+    border: 1px solid #ccc;
+    background-color:   rgb(36, 95, 36);
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bolder;
+    border-radius: 10px;
+    position: absolute;
+    top: 80px;
+    left: 1500px;
+    
+}
+.con3 a{
+    text-decoration: none;
+    color: white;
+}
+.text{
+    position: absolute;
+    top: 250px;
+    left: 50px;
+}
+.text p{
+    font-size: 20px;
+}
+table{
+    margin-top: 330px;
+    text-align: center;
+}
+th,td{
+     padding: 2px;
+}

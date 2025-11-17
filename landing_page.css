@@ -1,0 +1,202 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 20px;
+    position: fixed;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    z-index: 3;
+}
+.left{
+    display: flex;
+    gap: 5px;
+    color: rgb(36, 95, 36);
+    padding-left: 20px;
+    font-style: italic;
+}
+.left i{
+    font-size: 25px;
+}
+.middle{
+    display: flex;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+.middle a{
+    text-decoration: none;
+    color: rgb(36, 95, 36);
+}
+
+.right{
+    padding-right: 20px;
+    
+}
+.right a{
+    text-decoration: none;
+    color: black;
+}
+.right button{
+    padding: 10px 15px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+.right input{
+    padding: 10px 5px;
+    color: white;
+    background-color: rgb(36, 95, 36);
+    border-radius: 10px;
+    cursor: pointer;
+}
+.body1{
+    display: flex;
+    background: linear-gradient( rgb(195, 250, 195), rgb(244, 244, 223) );
+    padding: 20px;
+    padding-top: 150px;
+}
+.text h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 80px;
+    position: relative;
+    top: 60px;
+    left: 70px;
+}
+.text p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    position: relative;
+     top: 80px;
+    left: 70px;
+}
+.text input{
+     padding: 10px ;
+    color: white;
+    background-color: rgb(36, 95, 36);
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    top: 200px;
+    left: 70px;
+    font-size: 20px;
+}
+.text button{
+     padding: 10px 15px;
+    border: 1px solid black;
+    background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    top: 200px;
+    left: 70px;
+    font-size: 20px;
+    outline: none;
+    margin: 20px;
+    
+}
+.text a{
+    text-decoration: none;
+    color:  rgb(36, 95, 36);
+}
+.image{
+    position: relative;
+    top: 30px;
+    right: -120px;
+    background-color:  rgb(244, 244, 223);
+    margin: 50px;
+}
+.body2{
+    background-color: white;
+}
+.boxes, .boxes2{
+    background-color: rgb(251, 251, 243);
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.body2 h2{
+    text-align: center;
+    padding: 40px;
+    font-family: sans-serif;
+    font-size: 30px;
+}
+.box1{
+    background-color: white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.box2{
+    background-color:white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.box3{
+    background-color: white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.box4{
+    background-color: white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.box5{
+    background-color: white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.box6{
+    background-color:  white;
+    font-size: 18px;
+    padding: 30px;
+    margin: 10px;
+}
+.boxes i, .boxes2 i{
+    color:  rgb(36, 95, 36);
+    font-size: 40px;
+
+}
+.boxes h3,.boxes2 h3{
+    text-align: center;
+    padding: 20px;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background-color: rgb(195, 250, 195);
+    
+}
+.leftfoot{
+    display: flex;
+    padding-left: 50px;
+    gap: 20px;
+}
+.rightfoot{
+    padding-right: 50px;
+}
+.rightfoot i{
+    padding: 0px 20px;
+}
+    
+
+

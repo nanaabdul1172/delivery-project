@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 0px;
+    position: fixed;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    z-index: 3;
+    border: 1px solid #e9e4e4;
+}
+.left{
+    display: flex;
+    gap: 10px;
+    color:  rgb(36, 95, 36);
+}
+.left i{
+    font-size: 30px;
+}
+.middle{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.middle a{
+    color: rgb(36, 95, 36) ;
+    text-decoration: none;
+}
+.right{
+    gap: 20px;
+    position: relative;
+    bottom: 20px;
+    
+}
+.right button {
+    padding-right: 200px;
+    padding-left: 0px;
+    border: 1px solid #ccc;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    background-color: white;
+    color: #ccc;
+
+
+}
+.right i{
+    font-size: 20px;
+    color: #524f4f;
+    
+
+}
+.right a{
+    padding: 8px;
+    margin: 0px 10px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+
+
+}
+.right img{
+    margin: 2px 5px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    position: relative;
+    top: 20px;
+}
+.grid-section{
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    grid-template-areas: "menu main main main"
+                         "menu main main main";
+    background-color: white;
+    height: 100vh;
+}
+.menu{
+    grid-area: menu;
+}
+.main{
+    grid-area: main;
+}
+.menu h3{
+    color:  rgb(36, 95, 36);
+    margin-bottom: 40px;
+    margin-left: 20px;
+}
+.menu img{
+    width: 80px;
+    border-radius: 90%;
+    margin: 40px;
+    margin-bottom: 0px;
+}
+.left-menu i, label{
+    color:  rgb(36, 95, 36);
+    justify-content: space-evenly;
+    padding-bottom: 50px;
+    font-size: 30px;
+    
+}

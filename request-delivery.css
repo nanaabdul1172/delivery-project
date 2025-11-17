@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background-color: white;
+    padding: 0px;
+    position: fixed;
+    top: 0%;
+    right: 0%;
+    left: 0%;
+    z-index: 3;
+    border: 1px solid #e9e4e4;
+}
+.left{
+    display: flex;
+    gap: 10px;
+    color:  rgb(36, 95, 36);
+}
+.left i{
+    font-size: 30px;
+}
+.middle{
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.middle a{
+    text-decoration: none;
+    color:  rgb(36, 95, 36);
+}
+.right{
+    gap: 20px;
+    position: relative;
+    bottom: 20px;
+    
+}
+.right button {
+    padding-right: 200px;
+    padding-left: 0px;
+    border: 1px solid #ccc;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    background-color: white;
+    color: #ccc;
+
+
+}
+.right i{
+    font-size: 20px;
+    color: #524f4f;
+    
+
+}
+.right a{
+    padding: 8px;
+    margin: 0px 10px;
+    border: 1px solid #ccc;
+    text-decoration: none;
+    color: black;
+    border-radius: 10px;
+
+
+}
+.right img{
+    margin: 2px 5px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    position: relative;
+    top: 20px;
+}
+.delivery-form{
+    position: relative;
+    top: 80px;
+    left: 35%;
+    width: 600px;
+    height: 100vh;
+}
+.delivery-form h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.placeholder{
+    margin: 10px;
+    
+}
+.placeholder p{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 5px;
+    font-weight: bold;
+}
+.placeholder input{
+    padding: 8px;
+    padding-right: 350px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #ccc;
+}
+.placeholder button{
+    color: black;
+    background-color: rgb(180, 248, 180);
+    padding: 20px;
+    margin: 5px;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 550px;
+    font-weight: bold;
+    font-size: 15px;
+    text-transform: capitalize;
+    
+}
+.bottom button{
+     color: white;
+    background-color: rgb(36, 95, 36);
+    padding: 5px;
+    margin: 10px;
+    width: 550px;
+
+}
+.bottom{
+    margin: 10px;
+    padding: 10px;
+}
+.bottom input{
+    margin: 10px;
+}
+.delivery-form i{
+    color: rgb(36, 95, 36);
+}
